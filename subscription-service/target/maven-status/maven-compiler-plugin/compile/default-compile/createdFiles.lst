@@ -1,0 +1,16 @@
+com\example\subscription\dto\AuditEvent.class
+com\example\subscription\exception\GlobalExceptionHandler.class
+com\example\subscription\controller\SubscriptionController.class
+com\example\subscription\RestTemplateConfig.class
+com\example\subscription\service\SubscriptionService.class
+com\example\subscription\dto\SubscriptionRequest.class
+com\example\subscription\service\AuditOutboxScheduler.class
+com\example\subscription\mapper\SubscriptionMapper.class
+com\example\subscription\dto\AuditRequest.class
+com\example\subscription\repository\AuditOutboxRepository.class
+com\example\subscription\entity\Subscription.class
+com\example\subscription\repository\SubscriptionRepository.class
+com\example\subscription\SubscriptionServiceApplication.class
+com\example\subscription\dto\ErrorResponse.class
+com\example\subscription\mapper\SubscriptionMapperImpl.class
+com\example\subscription\entity\AuditOutbox.class

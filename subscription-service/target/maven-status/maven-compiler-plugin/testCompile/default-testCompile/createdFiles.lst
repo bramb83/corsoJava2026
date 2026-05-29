@@ -1,0 +1,3 @@
+com\example\subscription\service\SubscriptionServiceTest.class
+com\example\subscription\service\AuditOutboxSchedulerTest.class
+com\example\subscription\service\SubscriptionServiceApplicationTests.class

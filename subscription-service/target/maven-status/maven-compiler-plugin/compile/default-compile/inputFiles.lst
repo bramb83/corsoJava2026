@@ -1,0 +1,15 @@
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\dto\AuditRequest.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\dto\ErrorResponse.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\mapper\SubscriptionMapper.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\service\SubscriptionService.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\entity\Subscription.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\service\AuditOutboxScheduler.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\repository\AuditOutboxRepository.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\SubscriptionServiceApplication.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\entity\AuditOutbox.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\exception\GlobalExceptionHandler.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\controller\SubscriptionController.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\dto\SubscriptionRequest.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\repository\SubscriptionRepository.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\dto\AuditEvent.java
+C:\Users\Enrico.Brambilla.LAPTOP-S4D0OHF9\corsoJava2026\subscription-service\src\main\java\com\example\subscription\RestTemplateConfig.java
